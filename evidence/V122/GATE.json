@@ -1,0 +1,110 @@
+{
+  "version": "V122_local",
+  "parent_sha256": "fcb91115e897f42953c4ee9caf2c2d087d75746ff9e5bc2673a355b58d9442d7",
+  "nested_manifest_entries": {
+    "119": 134,
+    "118": 57,
+    "117": 56
+  },
+  "original_top_half_identities": 875,
+  "obstruction_alternatives": 1036,
+  "symmetry_classes": 158,
+  "distinct_catalogues": 23,
+  "independently_compared_orders": 39539,
+  "scan": {
+    "orders": 230802,
+    "valid": 7558,
+    "base": 2386,
+    "tags": 13317,
+    "kept": 2620
+  },
+  "first_stage_nodes": 13802031,
+  "first_stage_status": {
+    "EXCLUDED": 2516,
+    "RELAXATION_SURVIVES": 95,
+    "LIMIT": 9
+  },
+  "second_stage_nodes": 27355967,
+  "second_stage_status": {
+    "EXCLUDED": 62,
+    "LIMIT": 6,
+    "RELAXATION_SURVIVES": 36
+  },
+  "literal_joint_witnesses": 36,
+  "trace_unique_size_branches": 1128,
+  "trace_initial_nodes": 6613133,
+  "trace_all_executed_nodes": 10125967,
+  "trace_final_unique_nodes": 6942110,
+  "trace_rerun_rows": 54,
+  "new_local_keys": [
+    2,
+    6,
+    7,
+    8,
+    9,
+    11,
+    17
+  ],
+  "local_exclusions_total": 679,
+  "local_open_keys": 0,
+  "by_id": {
+    "2": {
+      "orbits": 11,
+      "upper_states": 42,
+      "initial_nonexcluded": 0,
+      "joint_nonexcluded": 0,
+      "final_open": 0
+    },
+    "6": {
+      "orbits": 21,
+      "upper_states": 1521,
+      "initial_nonexcluded": 92,
+      "joint_nonexcluded": 39,
+      "final_open": 0
+    },
+    "7": {
+      "orbits": 21,
+      "upper_states": 391,
+      "initial_nonexcluded": 3,
+      "joint_nonexcluded": 3,
+      "final_open": 0
+    },
+    "8": {
+      "orbits": 48,
+      "upper_states": 467,
+      "initial_nonexcluded": 6,
+      "joint_nonexcluded": 0,
+      "final_open": 0
+    },
+    "9": {
+      "orbits": 35,
+      "upper_states": 72,
+      "initial_nonexcluded": 0,
+      "joint_nonexcluded": 0,
+      "final_open": 0
+    },
+    "11": {
+      "orbits": 11,
+      "upper_states": 42,
+      "initial_nonexcluded": 0,
+      "joint_nonexcluded": 0,
+      "final_open": 0
+    },
+    "17": {
+      "orbits": 11,
+      "upper_states": 85,
+      "initial_nonexcluded": 3,
+      "joint_nonexcluded": 0,
+      "final_open": 0
+    }
+  },
+  "CP20_CP22_global_chain_certified": false,
+  "crown_global_coverage_certified": false,
+  "global_coverage": false,
+  "main_certificate": false,
+  "whole_theorem_verified": false,
+  "research_page_updated": false,
+  "published_or_submitted": false,
+  "independent_scope": "literal input crosswalk, alternative transitive-closure catalogue, arithmetic and run coverage; full independent upper/lower search and upstream pruning replay not claimed",
+  "separate_V120_V121_branch_merged": false
+}
